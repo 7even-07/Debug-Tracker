@@ -1,0 +1,82 @@
+.cus-header-trynow-btn {
+    color: #fff;
+    background-color: #03BCD4;
+    border-color: #03BCD4;
+}
+
+.cus-header-trynow-btn:hover {
+    color: #03BCD4;
+    background-color: #FFF;
+    border-color: #03BCD4;
+}
+
+
+.navbar.topnav-menu {
+    height: 100px;
+    box-shadow: 0 8px 20px 0 rgba(0, 0, 0, 0.1);
+}
+
+
+.cus-rating-list li{
+    background: #03BCD4;
+}
+
+.cus-rating-list li:last-child{
+
+    background: linear-gradient(to right, #03BCD4 50%, #CCC 50%)
+}
+
+
+
+/* @media (min-width:500px){
+.my-sm-5 {
+    margin-top: 2rem!important;
+    margin-bottom: 2rem!important;
+}
+} */
+
+/* @media(min-width: 575px)
+{
+
+} */
+@media (max-width: 575px)
+{
+
+}
+
+@media(min-width: 576px)
+{
+
+}
+
+@media (min-width: 768px)
+{
+
+}
+
+@media(min-width: 992px)
+{
+
+}
+
+@media(min-width: 1200px)
+{
+
+}
+
+@media(min-width: 1400px)
+{
+
+}
+
+
+
+
+
+@media screen and (max-width:450px){
+     .me-sm-5{
+        padding-left: 2px;
+        padding-right: 3px;
+    }
+}
+
